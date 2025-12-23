@@ -1,0 +1,18 @@
+{
+  "input_file": "test_data/Counting_Stars_ZH_multi-evidence-retrieval-searching_128000_32_32.jsonl",
+  "model": "doubao-seed-1-6-250615",
+  "evaluated": 16,
+  "exact_match_count": 11,
+  "exact_match_rate": 0.6875,
+  "avg_item_accuracy": 0.82421875,
+  "avg_multiset_recall": 0.986328125,
+  "token_budget": 10000000,
+  "total_tokens_used_observed": 328102,
+  "notes": {
+    "defaults_are_quota_safe": {
+      "max_samples": 16,
+      "max_context_size": 10000000,
+      "max_output_tokens": 1024
+    }
+  }
+}

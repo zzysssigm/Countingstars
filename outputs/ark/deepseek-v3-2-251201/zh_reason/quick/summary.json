@@ -1,0 +1,18 @@
+{
+  "input_file": "test_data/Counting_Stars_ZH_multi-evidence-retrieval-reasoning_128000_32_32.jsonl",
+  "model": "deepseek-v3-2-251201",
+  "evaluated": 2,
+  "exact_match_count": 2,
+  "exact_match_rate": 1.0,
+  "avg_item_accuracy": 1.0,
+  "avg_multiset_recall": 1.0,
+  "token_budget": 50000,
+  "total_tokens_used_observed": 9167,
+  "notes": {
+    "defaults_are_quota_safe": {
+      "max_samples": 2,
+      "max_context_size": 6400,
+      "max_output_tokens": 4096
+    }
+  }
+}

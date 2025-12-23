@@ -1,0 +1,58 @@
+{
+  "providers": {
+    "ark": {
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "api_key_env": "ARK_API_KEY",
+      "models": [
+        "doubao-seed-1-6-250615",
+        "deepseek-v3-2-251201",
+        "deepseek-v3-250324"
+      ]
+    },
+    "openai": {
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "models": [
+        "gpt-4o-mini"
+      ]
+    }
+  },
+  "datasets": {
+    "en_search": "test_data/Counting_Stars_EN_multi-evidence-retrieval-searching_128000_32_32.jsonl",
+    "en_reason": "test_data/Counting_Stars_EN_multi-evidence-retrieval-reasoning_128000_32_32.jsonl",
+    "zh_search": "test_data/Counting_Stars_ZH_multi-evidence-retrieval-searching_128000_32_32.jsonl",
+    "zh_reason": "test_data/Counting_Stars_ZH_multi-evidence-retrieval-reasoning_128000_32_32.jsonl"
+  },
+  "suites": {
+    "quick": {
+      "max_samples": 2,
+      "max_context_size": 6400,
+      "max_output_tokens": 1024,
+      "token_budget": 50000,
+      "concurrency": 4,
+      "max_qps": 4,
+      "sleep_s": 0.0,
+      "temperature": 0.0
+    },
+    "medium": {
+      "max_samples": 8,
+      "max_context_size": 25600,
+      "max_output_tokens": 1024,
+      "token_budget": 6000000,
+      "concurrency": 6,
+      "max_qps": 6,
+      "sleep_s": 0.0,
+      "temperature": 0.0
+    },
+    "full_32": {
+      "max_samples": 32,
+      "max_context_size": 1000000000,
+      "max_output_tokens": 1024,
+      "token_budget": 1000000000,
+      "concurrency": 8,
+      "max_qps": 8,
+      "sleep_s": 0.0,
+      "temperature": 0.0
+    }
+  }
+}
